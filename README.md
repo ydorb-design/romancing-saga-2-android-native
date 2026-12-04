@@ -11,7 +11,7 @@ This repo holds notes and a copy of the hand-written profile files. It never hol
 - Survey and provisional profile: done. See [notes/01-survey.md](notes/01-survey.md).
 - Bring-up: plays on the AYN Thor on Turnip (10 minutes, several battles, saving, mostly 60 fps). See [notes/02-bring-up.md](notes/02-bring-up.md).
 - Open: on Qualcomm's own driver, textures flicker in menus and the world, and the game crashed inside the driver after about 2 minutes. Use Turnip. See [notes/03-system-driver.md](notes/03-system-driver.md).
-- Upstream: profile pushed to the fork, branch [`rs2-profile`](https://github.com/ydorb-design/peanuts-native/tree/rs2-profile) (shader split check passed: full 51 s, targeted 5 s, tables identical). PR to `dev` not opened yet.
+- Upstream: profile on the fork, branch [`rs2-profile`](https://github.com/ydorb-design/peanuts-native/tree/rs2-profile); PR to `dev`: [igawa6/peanuts-native#1711](https://github.com/igawa6/peanuts-native/pull/1711) (opened 2026-12-04).
 
 ## Game
 

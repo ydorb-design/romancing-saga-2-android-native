@@ -11,7 +11,7 @@ This repo holds notes and a copy of the hand-written profile files. It never hol
 - Survey and provisional profile: done. See [notes/01-survey.md](notes/01-survey.md).
 - Bring-up: plays on the AYN Thor on Turnip (10 minutes, several battles, saving, mostly 60 fps). See [notes/02-bring-up.md](notes/02-bring-up.md).
 - Open: on Qualcomm's own driver, textures flicker in menus and the world, and the game crashed inside the driver after about 2 minutes. Use Turnip. See [notes/03-system-driver.md](notes/03-system-driver.md).
-- Upstream: profile in progress on the fork, branch `rs2-profile`. No PR yet.
+- Upstream: profile committed (branch `rs2-dev`), shader split check passed (full 51 s, targeted 5 s, tables identical). Not pushed yet.
 
 ## Game
 

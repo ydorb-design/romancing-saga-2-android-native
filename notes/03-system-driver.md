@@ -1,6 +1,6 @@
 # 03: Qualcomm's own driver (2026-12-04)
 
-Driver: Qualcomm Adreno Vulkan Driver, build `69e13475cb` (12/27/23). Loaded an existing save, no battle reached. This run reused the Turnip run's pipeline cache (not cleared first).
+Driver: Qualcomm Adreno Vulkan Driver, build `69e13475cb` (12/27/23). Loaded an existing save, no battle reached. This run started with an empty pipeline cache; it read the Turnip run's list of 541 pipeline keys, so its keys file includes them.
 
 ## What happened
 
